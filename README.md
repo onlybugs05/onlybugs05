@@ -5,7 +5,7 @@
 **Emergent Ventures Grant Recipient · Rust & Solana Systems Engineer · Web3 Security**
 
 <p align="center">
-  <a href="https://onlybugs05.github.io/kits/"><img src="https://img.shields.io/badge/Starter%20Kits-38e8b0?style=for-the-badge&logo=rocket&logoColor=05130f" /></a>
+  <a href="https://kits.onlybugs05.xyz/"><img src="https://img.shields.io/badge/Starter%20Kits-38e8b0?style=for-the-badge&logo=rocket&logoColor=05130f" /></a>
   <a href="https://x.com/OnlyBugs05"><img src="https://img.shields.io/badge/X-@OnlyBugs05-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://hackerone.com/onlybugs05"><img src="https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white" /></a>
   <a href="https://github.com/onlybugs05"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -43,7 +43,7 @@ Save weeks of boilerplate — source-available, zero secrets, verified passing t
 - **SolSight Solana Mobile RWA Starter Kit (`$49`)** — Native Android Expo + MWA app + Express CoinGecko RWA/Jupiter proxy + SGT verification (`tsc --noEmit` passing).
 - **All-Access Bundle (`$99`)** — All 3 kits + FREE **Catalyst-X Crypto News NLP Alert Kit** (`5/5 unittest` passing).
 
-👉 **Browse & Order:** https://onlybugs05.github.io/kits/ · X: `@OnlyBugs05` · Email: `hrushikeshjetti13@gmail.com`
+👉 **Browse & Order:** https://kits.onlybugs05.xyz/ · X: `@OnlyBugs05` · Email: `hrushikeshjetti13@gmail.com`
 
 ---
 
