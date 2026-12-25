@@ -48,3 +48,7 @@ Save weeks of boilerplate — source-available, zero secrets, verified passing t
 ---
 
 *Honest disclaimer: Trading starter kits are infrastructure software with dry-run defaults — no profitability or ROI is guaranteed.*
+
+### Latest Releases
+- **[SolTerm — Rust + Solana Terminal (TUI & CLI)](https://kits.onlybugs05.xyz/)** (`$29` / `₹2,500` UPI) — Pure-Rust developer TUI + scriptable `--json` CLI with offline Ed25519 curve checks, canonical PDA derivation, TPS/fee Overview, and Rust Doctor (`6/6 cargo test`). No `solana-cli` install needed.
+- **[perp-bot-adversarial-backtest](https://github.com/onlybugs05/perp-bot-adversarial-backtest)** (MIT, free) — 19-day Hyperliquid L2 adversarial backtest (`191,520` book rows) showing why an 8-trade `75% WR` streak dropped to `-0.57R/trade` (`27/27` perturbations losing).
