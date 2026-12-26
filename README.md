@@ -5,10 +5,10 @@
 **Emergent Ventures Grant Recipient · Rust & Solana Systems Engineer · Web3 Security**
 
 <p align="center">
-  <a href="https://kits.onlybugs05.xyz/"><img src="https://img.shields.io/badge/Starter%20Kits-38e8b0?style=for-the-badge&logo=rocket&logoColor=05130f" /></a>
+  <a href="https://kits.onlybugs05.xyz/"><img src="https://img.shields.io/badge/Starter%20Kits-9a3412?style=for-the-badge&logo=rocket&logoColor=f7f6f2" /></a>
+  <a href="https://onlybugs05.xyz/"><img src="https://img.shields.io/badge/Writing-1a1916?style=for-the-badge&logo=readme&logoColor=f7f6f2" /></a>
   <a href="https://x.com/OnlyBugs05"><img src="https://img.shields.io/badge/X-@OnlyBugs05-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://hackerone.com/onlybugs05"><img src="https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white" /></a>
-  <a href="https://github.com/onlybugs05"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 </div>
@@ -19,7 +19,7 @@
 
 - **Emergent Ventures Grant Recipient** — Awarded for **`sol-fastlane`**, an open-source async Rust Solana RPC latency, slot-lag, and failover router.
 - **Anchor v2 Open-Source Contributor** — PR #5352 on `otter-sec/anchor`.
-- **Rust / Solana / Security Tooling** — Building sBPF profilers, low-latency DEX execution infrastructure, and adversarial backtesting harnesses.
+- **Rust / Solana / Security Tooling** — Building sBPF profilers, low-latency DEX execution infrastructure, pure-Rust CLIs, and adversarial backtesting harnesses.
 
 ---
 
@@ -27,28 +27,29 @@
 
 | Project | Stack | What It Does |
 | :--- | :--- | :--- |
+| **[perp-bot-adversarial-backtest](https://github.com/onlybugs05/perp-bot-adversarial-backtest)** *(MIT)* | Python, Quant | 19-day Hyperliquid L2 adversarial backtest (`191,520` book rows): `75% WR` → `-0.57R/trade`, `27/27` perturbations losing |
 | **[sol-flame](https://github.com/onlybugs05/sol-flame)** | Rust, Mollusk SVM, DWARF | Zero-overhead sBPF Compute Unit & memory flamegraph profiler for Solana programs |
 | **[sol-fastlane-rs](https://github.com/onlybugs05/sol-fastlane-rs)** *(EV Grant)* | Rust, Tokio, Solana RPC | Multi-RPC latency, WebSocket slot-lag & priority-fee router with automatic failover |
 | **[vuln-vortex](https://github.com/onlybugs05/vuln-vortex)** | Python, Security | Automated reconnaissance & vulnerability scanning suite |
-| **[BioStack](https://github.com/onlybugs05/BioStack)** | HTML, CSS, JS | Self-hosted, privacy-first Linktree alternative |
 
 ---
 
-## Ready-to-Ship Engineering Starter Kits ($39–$99)
+## Engineering Source Kits (`$29–$99`)
 
-Save weeks of boilerplate — source-available, zero secrets, verified passing test suites, instant ZIP delivery (USDC / UPI / PayPal / Card):
+Source-available, zero secrets, **42/42 passing unit tests** + clean backend TypeScript, instant ZIP delivery (Card / Apple Pay / Google Pay via Dodo Payments, EVM & Solana USDC, or India UPI):
 
-- **Hypernova Rust Execution + Dashboard + Adversarial Audit Kit (`$49`)** — Async Tokio REST/WS perp framework, live Node.js dashboard, `audit.py` adversarial simulator (`26/26 cargo test` passing).
-- **Lighter Zero-Fee Dual-Engine Bot Kit (`$39`)** — Python `lighter-sdk` starter with Hyperliquid + Lighter WS lead-lag detector, 3-stage ratchet & risk governor (`5/5 pytest` passing).
-- **SolSight Solana Mobile RWA Starter Kit (`$49`)** — Native Android Expo + MWA app + Express CoinGecko RWA/Jupiter proxy + SGT verification (`tsc --noEmit` passing).
-- **All-Access Bundle (`$99`)** — All 3 kits + FREE **Catalyst-X Crypto News NLP Alert Kit** (`5/5 unittest` passing).
+- **[Hypernova Rust Execution Kit (`$59` / `₹5,000`)](https://kits.onlybugs05.xyz/hypernova-rust-execution-kit/)** — Async Tokio REST/WS perp engine, live Node.js dashboard, `audit.py` adversarial simulator (`26/26 cargo test` passing).
+- **[Lighter Zero-Fee Bot Kit (`$39` / `₹3,300`)](https://kits.onlybugs05.xyz/lighter-zero-fee-bot-kit/)** — Python `lighter-sdk` starter with Hyperliquid + Lighter WS feeds, dry-run default, 3-stage ratchet & risk governor (`5/5 pytest` passing).
+- **[SolSight RWA Mobile Kit (`$59` / `₹5,000`)](https://kits.onlybugs05.xyz/solsight-rwa-mobile-kit/)** — Native Android Expo + Solana MWA app + Express CoinGecko RWA/Jupiter proxy + SGT auth (`tsc --noEmit` passing).
+- **[SolTerm — Rust + Solana Terminal (`$29` / `₹2,500`, MIT)](https://kits.onlybugs05.xyz/solterm-rust-solana-tui/)** — Pure-Rust developer TUI + scriptable `--json` CLI with offline Ed25519 & PDA deriver (`6/6 cargo test`). No `solana-cli` needed.
+- **[All-Access Bundle — All 5 Kits (`$99` / `₹8,400`, save `$87`)](https://kits.onlybugs05.xyz/all-access-bundle/)** — All 4 paid kits + free **Catalyst-X Crypto News NLP Alert Kit** (`5/5 unittest` passing).
 
-👉 **Browse & Order:** https://kits.onlybugs05.xyz/ · X: `@OnlyBugs05` · Email: `hrushikeshjetti13@gmail.com`
+👉 **Storefront:** [kits.onlybugs05.xyz](https://kits.onlybugs05.xyz/) · **Writing:** [onlybugs05.xyz](https://onlybugs05.xyz/) · **X:** `@OnlyBugs05` · **Email:** `hrushikeshjetti13@gmail.com`
 
 ---
+
+## Latest Technical Write-Ups
+- **[Adversarial Backtest: Rust L2 Whale-Wall Perp Bot (75% WR → -0.57R/trade)](https://onlybugs05.xyz/posts/adversarial-backtest-rust-perp-bot/)**
+- **[SolTerm: Pure-Rust Solana Developer Terminal (TUI & --json CLI)](https://onlybugs05.xyz/posts/solterm-rust-solana-tui-cli/)**
 
 *Honest disclaimer: Trading starter kits are infrastructure software with dry-run defaults — no profitability or ROI is guaranteed.*
-
-### Latest Releases
-- **[SolTerm — Rust + Solana Terminal (TUI & CLI)](https://kits.onlybugs05.xyz/)** (`$29` / `₹2,500` UPI) — Pure-Rust developer TUI + scriptable `--json` CLI with offline Ed25519 curve checks, canonical PDA derivation, TPS/fee Overview, and Rust Doctor (`6/6 cargo test`). No `solana-cli` install needed.
-- **[perp-bot-adversarial-backtest](https://github.com/onlybugs05/perp-bot-adversarial-backtest)** (MIT, free) — 19-day Hyperliquid L2 adversarial backtest (`191,520` book rows) showing why an 8-trade `75% WR` streak dropped to `-0.57R/trade` (`27/27` perturbations losing).
