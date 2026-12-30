@@ -47,7 +47,7 @@ Source-available, zero secrets, **51/51 passing unit tests** + clean backend Typ
 - **[SolTerm — Rust + Solana Terminal (`$29`, MIT)](https://kits.onlybugs05.xyz/solterm-rust-solana-tui/)** — Pure-Rust developer TUI + scriptable `--json` CLI with offline Ed25519 & PDA deriver (`6/6 cargo test`). No `solana-cli` needed.
 - **[All-Access Bundle — All 6 Kits (`$99`, save `$146`)](https://kits.onlybugs05.xyz/all-access-bundle/)** — All 5 paid kits + free **Catalyst-X Crypto News NLP Alert Kit** (`5/5 unittest` passing).
 
-👉 **Storefront:** [kits.onlybugs05.xyz](https://kits.onlybugs05.xyz/) · **Writing & Free Tools:** [onlybugs05.xyz](https://onlybugs05.xyz/) · **X:** `@OnlyBugs05` · **Email:** `hrushikeshjetti13@gmail.com`
+👉 **Storefront:** [kits.onlybugs05.xyz](https://kits.onlybugs05.xyz/) · **Writing & Free Tools:** [onlybugs05.xyz](https://onlybugs05.xyz/) · **X:** `@OnlyBugs05` · **Email:** `contact@hrushikeshjetti.dev`
 
 ---
 
